@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>20 CSS Property Demos</title>
+
+<style>
+body{
+  font-family: Arial;
+  padding:20px;
+}
+
+.box{
+  padding:20px;
+  margin:20px 0;
+  border:2px solid black;
+}
+
+/* 1 */
+.caret-color-demo{
+  caret-color: red;
+}
+
+/* 2 */
+.caret-shape-demo{
+  caret-shape: block;
+}
+
+/* 3 */
+.forced-color-demo{
+  forced-color-adjust: black
+  ;
+}
+
+/* 4 */
+.print-color-demo{
+  print-color-adjust: exact;
+}
+
+/* 5 */
+@page{
+  page-orientation: landscape;
+}
+
+/* 6 */
+@page{
+  size: A4;
+}
+
+/* 7 */
+.quotes-demo{
+  quotes: "«" "»";
+}
+.quotes-demo:before{
+  content: open-quote;
+}
+.quotes-demo:after{
+  content: close-quote;
+}
+
+/* 8 */
+.will-change-demo{
+  will-change: transform;
+  transition: transform 0.5s;
+}
+.will-change-demo:hover{
+  transform: scale(1.2);
+}
+
+/* 9 */
+.touch-action-demo{
+  touch-action: none;
+}
+
+/* 10 */
+.overscroll-demo{
+  width:200px;
+  height:80px;
+  overflow:auto;
+  overscroll-behavior: contain;
+}
+
+/* 11 */
+.overscroll-x-demo{
+  width:200px;
+  overflow:auto;
+  white-space:nowrap;
+  overscroll-behavior-x: contain;
+}
+
+/* 12 */
+.overscroll-y-demo{
+  width:200px;
+  height:80px;
+  overflow:auto;
+  overscroll-behavior-y: contain;
+}
+
+/* 13 */
+.text-rendering-demo{
+  text-rendering: optimizeLegibility;
+}
+
+/* 14 */
+.font-kerning-demo{
+  font-kerning: normal;
+}
+
+/* 15 */
+.font-variant-numeric-demo{
+  font-variant-numeric: oldstyle-nums;
+}
+
+/* 16 */
+.font-variant-ligatures-demo{
+  font-variant-ligatures: common-ligatures;
+}
+
+/* 17 */
+.font-variant-east-asian-demo{
+  font-variant-east-asian: full-width;
+}
+
+/* 18 */
+.perspective-origin-demo{
+  perspective: 200px;
+  perspective-origin: left;
+}
+.perspective-origin-demo div{
+  width:100px;
+  height:100px;
+  background:red;
+  transform: rotateY(45deg);
+}
+
+/* 19 */
+.transform-style-demo{
+  perspective:200px;
+}
+.transform-style-demo div{
+  width:100px;
+  height:100px;
+  background:blue;
+  transform-style: preserve-3d;
+  transform: rotateY(45deg);
+}
+
+/* 20 */
+.isolation-demo{
+  isolation: isolate;
+  background: lightblue;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box caret-color-demo">
+1. caret-color<br>
+<input type="text" placeholder="Type here">
+</div>
+
+<div class="box caret-shape-demo">
+2. caret-shape<br>
+<input type="text" placeholder="Block caret">
+</div>
+
+<div class="box forced-color-demo">
+3. forced-color-adjust
+</div>
+
+<div class="box print-color-demo">
+4. print-color-adjust (Check in print preview)
+</div>
+
+<div class="box">
+5. page-orientation (Landscape in print)
+</div>
+
+<div class="box">
+6. size (A4 print size)
+</div>
+
+<div class="box quotes-demo">
+7. quotes property
+</div>
+
+<div class="box will-change-demo">
+8. will-change (Hover me)
+</div>
+
+<div class="box touch-action-demo">
+9. touch-action (Touch disabled)
+</div>
+
+<div class="box overscroll-demo">
+10. overscroll-behavior<br>
+Scrollable content Scrollable content Scrollable content
+</div>
+
+<div class="box overscroll-x-demo">
+11. overscroll-behavior-x<br>
+Horizontal Scroll Horizontal Scroll Horizontal Scroll
+</div>
+
+<div class="box overscroll-y-demo">
+12. overscroll-behavior-y<br>
+Scrollable content Scrollable content Scrollable content
+</div>
+
+<div class="box text-rendering-demo">
+13. text-rendering Example
+</div>
+
+<div class="box font-kerning-demo">
+14. font-kerning AV AV AV
+</div>
+
+<div class="box font-variant-numeric-demo">
+15. font-variant-numeric 1234567890
+</div>
+
+<div class="box font-variant-ligatures-demo">
+16. font-variant-ligatures office
+</div>
+
+<div class="box font-variant-east-asian-demo">
+17. font-variant-east-asian text
+</div>
+
+<div class="box perspective-origin-demo">
+18. perspective-origin
+<div></div>
+</div>
+
+<div class="box transform-style-demo">
+19. transform-style
+<div></div>
+</div>
+
+<div class="box isolation-demo">
+20. isolation example
+</div>
+
+</body>
+</html>
